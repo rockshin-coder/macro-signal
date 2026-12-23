@@ -1,8 +1,8 @@
 {
   "current": {
     "date": "2026-12-25",
-    "sell_score": 43.3,
-    "buy_score": 44.3,
+    "sell_score": 36.8,
+    "buy_score": 45.1,
     "signal": "HOLD",
     "action": "현 포지션 유지 — 아무것도 하지 마세요",
     "sell_detail": [
@@ -18,33 +18,49 @@
         "indicator": "yield_curve_4w",
         "direction": "low",
         "weight": 0.0658,
-        "percentile": 27.4,
-        "danger": 72.6,
-        "contrib": 4.78
+        "percentile": 30.5,
+        "danger": 69.5,
+        "contrib": 4.57
       },
       {
         "indicator": "vix",
         "direction": "high",
         "weight": 0.124,
-        "percentile": 44.0,
-        "danger": 44.0,
-        "contrib": 5.46
+        "percentile": 47.5,
+        "danger": 47.5,
+        "contrib": 5.89
+      },
+      {
+        "indicator": "credit_spread_2w",
+        "direction": "high",
+        "weight": 0.1316,
+        "percentile": 34.0,
+        "danger": 34.0,
+        "contrib": 4.47
+      },
+      {
+        "indicator": "credit_spread",
+        "direction": "high",
+        "weight": 0.1661,
+        "percentile": 20.1,
+        "danger": 20.1,
+        "contrib": 3.33
       },
       {
         "indicator": "hy_spread_2w",
         "direction": "high",
         "weight": 0.145,
-        "percentile": 11.0,
-        "danger": 11.0,
-        "contrib": 1.6
+        "percentile": 11.7,
+        "danger": 11.7,
+        "contrib": 1.69
       },
       {
         "indicator": "vix_2w",
         "direction": "high",
         "weight": 0.0219,
-        "percentile": 5.4,
-        "danger": 5.4,
-        "contrib": 0.12
+        "percentile": 5.8,
+        "danger": 5.8,
+        "contrib": 0.13
       }
     ],
     "buy_detail": [
@@ -60,25 +76,41 @@
         "indicator": "vix",
         "direction": "low",
         "weight": 0.1365,
-        "percentile": 44.0,
-        "safety": 44.0,
-        "contrib": 6.01
+        "percentile": 47.5,
+        "safety": 47.5,
+        "contrib": 6.48
+      },
+      {
+        "indicator": "credit_spread_4w",
+        "direction": "low",
+        "weight": 0.0834,
+        "percentile": 52.9,
+        "safety": 52.9,
+        "contrib": 4.41
       },
       {
         "indicator": "hy_spread_4w",
         "direction": "low",
         "weight": 0.087,
-        "percentile": 32.9,
-        "safety": 32.9,
-        "contrib": 2.86
+        "percentile": 34.9,
+        "safety": 34.9,
+        "contrib": 3.03
       },
       {
         "indicator": "vix_4w",
         "direction": "low",
         "weight": 0.0925,
-        "percentile": 8.1,
-        "safety": 8.1,
-        "contrib": 0.75
+        "percentile": 8.9,
+        "safety": 8.9,
+        "contrib": 0.82
+      },
+      {
+        "indicator": "credit_spread",
+        "direction": "low",
+        "weight": 0.0277,
+        "percentile": 20.1,
+        "safety": 20.1,
+        "contrib": 0.56
       }
     ]
   },
@@ -99,15 +131,15 @@
           "hi": 55,
           "down_prob": 13.3,
           "avg_ret": 0.17,
-          "n": 638
+          "n": 637
         },
         {
           "band": "주의",
           "lo": 55,
           "hi": 65,
-          "down_prob": 20.6,
+          "down_prob": 20.5,
           "avg_ret": -0.03,
-          "n": 243
+          "n": 244
         },
         {
           "band": "경고",
@@ -139,17 +171,17 @@
           "band": "보통",
           "lo": 40,
           "hi": 55,
-          "down_prob": 19.1,
+          "down_prob": 19.2,
           "avg_ret": 0.25,
-          "n": 638
+          "n": 637
         },
         {
           "band": "주의",
           "lo": 55,
           "hi": 65,
-          "down_prob": 23.9,
+          "down_prob": 23.8,
           "avg_ret": 0.32,
-          "n": 243
+          "n": 244
         },
         {
           "band": "경고",
@@ -198,7 +230,7 @@
           "lo": 65,
           "hi": 75,
           "down_prob": 24.3,
-          "avg_ret": 1.17,
+          "avg_ret": 1.18,
           "n": 136
         },
         {
@@ -240,7 +272,7 @@
           "lo": 65,
           "hi": 75,
           "down_prob": 25.9,
-          "avg_ret": 1.28,
+          "avg_ret": 1.29,
           "n": 135
         },
         {
@@ -282,7 +314,7 @@
           "lo": 65,
           "hi": 75,
           "down_prob": 25.9,
-          "avg_ret": 1.09,
+          "avg_ret": 1.1,
           "n": 135
         },
         {
@@ -350,7 +382,7 @@
           "lo": 40,
           "hi": 55,
           "down_prob": 20.4,
-          "avg_ret": 1.83,
+          "avg_ret": 1.84,
           "n": 636
         },
         {
@@ -358,7 +390,7 @@
           "lo": 55,
           "hi": 65,
           "down_prob": 26.3,
-          "avg_ret": 1.81,
+          "avg_ret": 1.82,
           "n": 243
         },
         {
@@ -427,7 +459,7 @@
           "band": "낮음",
           "lo": 0,
           "hi": 40,
-          "up_prob": 33.2,
+          "up_prob": 33.3,
           "avg_ret": 0.34,
           "n": 708
         },
@@ -469,8 +501,8 @@
           "band": "낮음",
           "lo": 0,
           "hi": 40,
-          "up_prob": 40.0,
-          "avg_ret": 0.62,
+          "up_prob": 40.1,
+          "avg_ret": 0.63,
           "n": 708
         },
         {
@@ -520,7 +552,7 @@
           "lo": 40,
           "hi": 55,
           "up_prob": 40.0,
-          "avg_ret": 0.73,
+          "avg_ret": 0.74,
           "n": 852
         },
         {
@@ -553,7 +585,7 @@
           "band": "낮음",
           "lo": 0,
           "hi": 40,
-          "up_prob": 48.4,
+          "up_prob": 48.5,
           "avg_ret": 1.26,
           "n": 707
         },
@@ -595,7 +627,7 @@
           "band": "낮음",
           "lo": 0,
           "hi": 40,
-          "up_prob": 52.0,
+          "up_prob": 52.1,
           "avg_ret": 1.55,
           "n": 706
         },
@@ -603,7 +635,7 @@
           "band": "보통",
           "lo": 40,
           "hi": 55,
-          "up_prob": 44.8,
+          "up_prob": 44.9,
           "avg_ret": 1.05,
           "n": 851
         },
@@ -1415,7 +1447,7 @@
     },
     {
       "date": "2020-11-20",
-      "sell": 36.1,
+      "sell": 36.0,
       "buy": 53.2,
       "sp500": 3630.0,
       "sell_contributions": {
@@ -5293,7 +5325,7 @@
     },
     {
       "date": "2025-08-08",
-      "sell": 43.5,
+      "sell": 43.4,
       "buy": 53.9,
       "sp500": 6469.0,
       "sell_contributions": {
@@ -5303,7 +5335,7 @@
         "credit_spread_2w": 10.2,
         "hy_spread": 2.0,
         "hy_spread_2w": 10.6,
-        "fin_stress": 2.9,
+        "fin_stress": 2.8,
         "rate_hiking": 0.0,
         "yield_curve_4w": 3.7
       }
@@ -5966,7 +5998,7 @@
         "credit_spread_2w": 4.0,
         "hy_spread": 1.3,
         "hy_spread_2w": 6.6,
-        "fin_stress": 1.1,
+        "fin_stress": 1.0,
         "rate_hiking": 0.0,
         "yield_curve_4w": 3.4
       }
@@ -6289,7 +6321,7 @@
         "credit_spread_2w": 0.4,
         "hy_spread": 0.6,
         "hy_spread_2w": 8.5,
-        "fin_stress": 1.7,
+        "fin_stress": 1.6,
         "rate_hiking": 0.0,
         "yield_curve_4w": 6.0
       }
@@ -6495,7 +6527,7 @@
     },
     {
       "date": "2026-12-18",
-      "sell": 53.3,
+      "sell": 55.4,
       "buy": 57.3,
       "sp500": 7349.0,
       "sell_contributions": {
@@ -6505,27 +6537,30 @@
         "credit_spread_2w": 6.9,
         "hy_spread": 6.7,
         "hy_spread_2w": 10.0,
+        "fin_stress": 4.8,
         "yield_curve_4w": 5.1
       }
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sell": null,
       "buy": null,
-      "sp500": 7318.0,
+      "sp500": 7378.0,
       "sell_contributions": {}
     },
     {
       "date": "2026-12-25",
-      "sell": 43.3,
-      "buy": 44.3,
-      "sp500": 7318.0,
+      "sell": 36.8,
+      "buy": 45.1,
+      "sp500": 7378.0,
       "sell_contributions": {
-        "vix": 5.5,
+        "vix": 5.9,
         "vix_2w": 0.1,
+        "credit_spread": 3.3,
+        "credit_spread_2w": 4.5,
         "hy_spread": 6.6,
-        "hy_spread_2w": 1.6,
-        "yield_curve_4w": 4.8
+        "hy_spread_2w": 1.7,
+        "yield_curve_4w": 4.6
       }
     }
   ],
@@ -6535,8 +6570,8 @@
       "direction": "high",
       "weight": 0.145,
       "score_type": "sell",
-      "high_q_ret": 0.24,
-      "low_q_ret": 2.22,
+      "high_q_ret": 0.26,
+      "low_q_ret": 2.24,
       "predictive_power": 1.98
     },
     {
@@ -6544,9 +6579,9 @@
       "direction": "high",
       "weight": 0.0706,
       "score_type": "sell",
-      "high_q_ret": 1.76,
+      "high_q_ret": 1.81,
       "low_q_ret": -0.11,
-      "predictive_power": 1.87
+      "predictive_power": 1.92
     },
     {
       "indicator": "hy_spread_4w",
@@ -6564,7 +6599,7 @@
       "score_type": "sell",
       "high_q_ret": 1.4,
       "low_q_ret": 0.48,
-      "predictive_power": 0.91
+      "predictive_power": 0.92
     },
     {
       "indicator": "ted_spread",
@@ -6576,15 +6611,6 @@
       "predictive_power": 0.38
     },
     {
-      "indicator": "credit_spread_2w",
-      "direction": "high",
-      "weight": 0.1316,
-      "score_type": "sell",
-      "high_q_ret": 0.84,
-      "low_q_ret": 0.47,
-      "predictive_power": 0.37
-    },
-    {
       "indicator": "yield_curve_4w",
       "direction": "low",
       "weight": 0.0658,
@@ -6592,6 +6618,15 @@
       "high_q_ret": 0.95,
       "low_q_ret": 0.58,
       "predictive_power": 0.37
+    },
+    {
+      "indicator": "credit_spread_2w",
+      "direction": "high",
+      "weight": 0.1316,
+      "score_type": "sell",
+      "high_q_ret": 0.83,
+      "low_q_ret": 0.47,
+      "predictive_power": 0.36
     },
     {
       "indicator": "rate_hiking",
@@ -9058,7 +9093,7 @@
     {
       "date": "2016-07-29",
       "price": 2164.0,
-      "sell": 47.1,
+      "sell": 47.0,
       "buy": 54.1
     },
     {
@@ -10408,7 +10443,7 @@
     {
       "date": "2020-11-20",
       "price": 3630.0,
-      "sell": 36.1,
+      "sell": 36.0,
       "buy": 53.2
     },
     {
@@ -11884,7 +11919,7 @@
     {
       "date": "2025-08-08",
       "price": 6469.0,
-      "sell": 43.5,
+      "sell": 43.4,
       "buy": 53.9
     },
     {
@@ -12310,23 +12345,17 @@
     {
       "date": "2026-12-18",
       "price": 7349.0,
-      "sell": 53.3,
+      "sell": 55.4,
       "buy": 57.3
     },
     {
-      "date": "2026-12-22",
-      "price": 7318.0,
+      "date": "2026-12-23",
+      "price": 7378.0,
       "sell": null,
       "buy": null
     }
   ],
   "daily_nowcast": [
-    {
-      "date": "2026-08-18",
-      "sell": 34.9,
-      "buy": 50.4,
-      "price": 7692.0
-    },
     {
       "date": "2026-08-19",
       "sell": 29.7,
@@ -12485,7 +12514,7 @@
     },
     {
       "date": "2026-09-24",
-      "sell": 28.3,
+      "sell": 28.2,
       "buy": 58.2,
       "price": 7704.0
     },
@@ -12827,41 +12856,47 @@
     },
     {
       "date": "2026-12-14",
-      "sell": 71.9,
+      "sell": 72.7,
       "buy": 19.8,
       "price": 6985.0
     },
     {
       "date": "2026-12-15",
-      "sell": 77.0,
+      "sell": 77.4,
       "buy": 21.8,
       "price": 6893.0
     },
     {
       "date": "2026-12-16",
-      "sell": 75.8,
+      "sell": 76.3,
       "buy": 25.7,
       "price": 6974.0
     },
     {
       "date": "2026-12-17",
-      "sell": 68.6,
+      "sell": 69.6,
       "buy": 33.0,
       "price": 7197.0
     },
     {
       "date": "2026-12-18",
-      "sell": 54.3,
+      "sell": 56.3,
       "buy": 47.8,
       "price": 7301.0
     },
     {
       "date": "2026-12-21",
-      "sell": 52.7,
-      "buy": 43.6,
+      "sell": 44.9,
+      "buy": 47.0,
       "price": 7349.0
+    },
+    {
+      "date": "2026-12-22",
+      "sell": 57.9,
+      "buy": 45.0,
+      "price": null
     }
   ],
   "forecast": null,
-  "generated_at": "2026-12-22T21:16:43.928854"
+  "generated_at": "2026-12-23T21:08:22.642425"
 }
